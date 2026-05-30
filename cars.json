@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Toyota",
+    "model": "Camry",
+    "licensePlate": "A001AA77",
+    "year": 2021,
+    "pricePerDay": 3500.0,
+    "isAvailable": true,
+    "mileage": 45000
+  },
+  {
+    "id": 2,
+    "brand": "BMW",
+    "model": "X5",
+    "licensePlate": "B002BB77",
+    "year": 2022,
+    "pricePerDay": 7500.0,
+    "isAvailable": false,
+    "mileage": 22000
+  },
+  {
+    "id": 3,
+    "brand": "Hyundai",
+    "model": "Solaris",
+    "licensePlate": "C003CC77",
+    "year": 2020,
+    "pricePerDay": 1800.0,
+    "isAvailable": true,
+    "mileage": 78000
+  },
+  {
+    "id": 5,
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "licensePlate": "K005KK77",
+    "year": 2019,
+    "pricePerDay": 1600.0,
+    "isAvailable": false,
+    "mileage": 110000
+  },
+  {
+    "id": 6,
+    "brand": "Mercedes",
+    "model": "E-Class",
+    "licensePlate": "M006MM77",
+    "year": 2022,
+    "pricePerDay": 8500.0,
+    "isAvailable": true,
+    "mileage": 18500
+  },
+  {
+    "id": 7,
+    "brand": "Lada",
+    "model": "Vesta",
+    "licensePlate": "N007NN77",
+    "year": 2020,
+    "pricePerDay": 1100.0,
+    "isAvailable": true,
+    "mileage": 55000
+  }
+]

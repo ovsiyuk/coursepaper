@@ -1,0 +1,8 @@
+id;brand;model;licensePlate;year;pricePerDay;isAvailable;mileage
+1;Toyota;Camry;A001AA77;2021;3500.0;true;45000
+2;BMW;X5;B002BB77;2022;7200.0;false;22000
+3;Hyundai;Solaris;C003CC77;2020;1800.0;true;78000
+4;Kia;Sportage;E004EE77;2023;4100.0;true;11000
+5;Volkswagen;Polo;K005KK77;2019;1600.0;false;110000
+6;Mercedes;E-Class;M006MM77;2022;8500.0;true;18500
+7;Lada;Vesta;N007NN77;2020;1100.0;true;55000
